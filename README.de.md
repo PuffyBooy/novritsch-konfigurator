@@ -67,6 +67,11 @@ python3 -m http.server 8000
 
 Fanprojekt, **nicht mit Novritsch verbunden**. Die 3D-Modelle sind nach den öffentlichen Produktfotos von [eu.novritsch.com](https://eu.novritsch.com) nachgebaut (mit Erlaubnis). Preise sind Richtpreise aus dem EU-Shop, Stand 26.11.2026, teils Aktionspreise. Passform und Preis vor dem Kauf im Shop prüfen.
 
+## 📄 Lizenz
+
+Alle Rechte vorbehalten. Der Quellcode ist zum Anschauen öffentlich, darf aber ohne meine schriftliche Erlaubnis nicht verwendet, kopiert, verändert oder weitergegeben werden. Produktfotos, 3D-Modelle und die Marke Novritsch werden mit Erlaubnis nur für dieses Fanprojekt verwendet und dürfen nicht weiterverwendet werden. Details: [LICENSE](LICENSE).
+
+
 ---
 
 <p align="center"><sub>Gebaut von <a href="https://github.com/PuffyBooy">Alexander Höbe</a> in Wien</sub></p>
