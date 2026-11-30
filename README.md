@@ -69,6 +69,11 @@ python3 -m http.server 8000
 
 Fan project, **not affiliated with Novritsch**. The 3D models were recreated from the public product photos on [eu.novritsch.com](https://eu.novritsch.com) with Novritsch's permission. Prices are guide prices from the EU shop as of 26 Nov 2026, partly sale prices. Always check fit and price in the shop before you buy.
 
+## 📄 License
+
+All rights reserved. The source code is public so it can be viewed, but it may not be used, copied, modified or distributed without my written permission. Product photos, 3D models and the Novritsch brand are used with permission for this fan project only and may not be reused. Details: [LICENSE](LICENSE).
+
+
 ---
 
 <p align="center"><sub>Built by <a href="https://github.com/PuffyBooy">Alexander Höbe</a> in Vienna</sub></p>
