@@ -727,7 +727,7 @@ mix(mix(h3(i+vec3(0,0,1)),h3(i+vec3(1,0,1)),f.x),mix(h3(i+vec3(0,1,1)),h3(i+vec3
 // Materialklassen laut Recherche (Hersteller/Händler): Polymer (glasfaserverstärkt), eloxiertes Alu, Bronze-Eloxal (SSQ4), brünierter Stahl, Gummi
 const MCLS={poly:{metalness:0,roughness:.62,clearcoat:0,ccr:0,grain:[3000,.10]},alu:{metalness:.55,roughness:.36,clearcoat:.35,ccr:.38,grain:[6000,.03]},
  bronze:{metalness:.72,roughness:.32,clearcoat:.42,ccr:.30,grain:[6000,.03],tint:[2.6,2.15,1.75]},steel:{metalness:.75,roughness:.46,clearcoat:.12,ccr:.6,grain:[4200,.06]},rubber:{metalness:0,roughness:.9,clearcoat:0,ccr:0,grain:[1900,.28]}};
-const BASECLS={Anodized_Black:'alu',Polymer_Black:'poly',Grey_Polymer:'poly',Emboss:'poly',Rubber:'rubber'};
+const BASECLS={Anodized_Black:'alu',Polymer_Black:'poly',Grey_Polymer:'poly',Emboss:'poly',Rubber:'rubber',Rubber_Stipple:'rubber'};
 const clsOf=n=>{const m=/__([a-z]+)/.exec(n||'');return m?m[1]:BASECLS[(n||'').replace(/\.\d+$/,'')]};
 const upCache={};
 function upgrade(m){const c=clsOf(m.name),C=MCLS[c];if(!C||m.isMeshPhysicalMaterial)return m;if(upCache[m.uuid])return upCache[m.uuid];
